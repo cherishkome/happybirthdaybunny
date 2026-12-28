@@ -3286,5 +3286,91 @@ body {
         width: min(98vw, calc(96dvh * 950 / 650));
         aspect-ratio: 950 / 650;
         max-height: 96dvh;
+    }/* =================================
+   MOBILE BOOK — ONE PAGE AT A TIME
+================================= */
+
+@media screen and (max-width: 600px) {
+
+    body {
+        min-height: 100svh;
+        height: auto;
+        overflow-x: hidden;
+        overflow-y: auto;
+        align-items: flex-start;
     }
+
+    .book-container {
+        width: 100%;
+        min-height: 100svh;
+        padding: 15px 0;
+        justify-content: flex-start;
+    }
+
+    .letter-book {
+        width: 94vw;
+        height: 85svh;
+        aspect-ratio: auto;
+    }
+
+    .letter-book .inside {
+        position: absolute;
+        inset: 0;
+        display: flex;
+        flex-direction: column;
+        overflow-y: auto;
+        overflow-x: hidden;
+        scroll-snap-type: y mandatory;
+        opacity: 1;
+        scrollbar-width: none;
+    }
+
+    .letter-book .inside::-webkit-scrollbar {
+        display: none;
+    }
+
+    .letter-book .page {
+        flex: 0 0 100%;
+        width: 100%;
+        height: 100%;
+        min-height: 100%;
+        scroll-snap-align: start;
+        scroll-snap-stop: always;
+    }
+
+    .letter-book .letter-left {
+        justify-content: flex-start;
+        overflow: hidden;
+    }
+
+    .letter-book .letter-scroll {
+        flex: 1;
+        min-height: 0;
+        width: 100%;
+        overflow-y: auto;
+        overscroll-behavior: contain;
+    }
+
+    .letter-book .letter-right {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .letter-book .right-photo {
+        width: 100%;
+        height: 85%;
+    }
+
+    .letter-book .right-photo img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .instruction {
+        margin-top: 12px;
+    }
+}
 }
