@@ -1,4 +1,4 @@
-* {
+ * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -3054,5 +3054,161 @@ body {
     .decoration-two,
     .decoration-four {
         font-size: 23px;
+    }
+}/* =========================================
+   THE BUNNY EDITION
+   UPDATED BOOK SIZE AND MOBILE LANDSCAPE
+========================================= */
+
+/* BIGGER BOOK ON DESKTOP AND TABLET */
+
+.book,
+.letter-book,
+.favourites-book,
+.page-four-book,
+.wrapped-book,
+.page-six-book,
+.page-seven-book,
+.page-eight-book,
+.page-nine-book,
+.page-ten-book,
+.page-eleven-book {
+    width: min(94vw, 1200px);
+    aspect-ratio: 950 / 650;
+    flex-shrink: 0;
+}
+
+/* KEEP ALL INSIDE PAGES FITTING THE BOOK */
+
+.book .inside,
+.letter-book .inside,
+.favourites-book .inside,
+.page-four-book .inside,
+.wrapped-book .inside,
+.page-six-book .inside,
+.page-seven-book .page-seven-inside,
+.page-eight-book .page-eight-inside,
+.page-nine-book .page-nine-inside,
+.page-ten-book .page-ten-inside,
+.page-eleven-book .page-eleven-inside {
+    width: 100%;
+    height: 100%;
+}
+
+/* MAKE THE COVER MATCH THE BIGGER BOOK */
+
+.book-cover {
+    height: 100%;
+}
+
+/* BIGGER FINAL PAGE */
+
+.final-page {
+    width: min(94vw, 1200px);
+    aspect-ratio: 950 / 650;
+}
+
+/* MOBILE LANDSCAPE */
+
+@media screen and (orientation: landscape) and (max-height: 500px) {
+
+    html,
+    body {
+        width: 100%;
+        height: 100%;
+        min-height: 100%;
+        overflow: hidden;
+    }
+
+    body {
+        align-items: center;
+        justify-content: center;
+    }
+
+    .book-container {
+        width: 100vw;
+        height: 100svh;
+        min-height: 0;
+        padding: 0;
+        justify-content: center;
+        align-items: center;
+        overflow: hidden;
+    }
+
+    .book,
+    .letter-book,
+    .favourites-book,
+    .page-four-book,
+    .wrapped-book,
+    .page-six-book,
+    .page-seven-book,
+    .page-eight-book,
+    .page-nine-book,
+    .page-ten-book,
+    .page-eleven-book {
+        width: min(96vw, 90svh * 950 / 650);
+        max-width: 96vw;
+        max-height: 90svh;
+        aspect-ratio: 950 / 650;
+        flex-shrink: 0;
+    }
+
+    .inside,
+    .page-seven-inside,
+    .page-eight-inside,
+    .page-nine-inside,
+    .page-ten-inside,
+    .page-eleven-inside {
+        width: 100%;
+        height: 100%;
+    }
+
+    .book-cover {
+        height: 100%;
+    }
+
+    .instruction {
+        display: none;
+    }
+
+    .final-page-body {
+        width: 100vw;
+        height: 100svh;
+        min-height: 0;
+        overflow: hidden;
+        padding: 0;
+    }
+
+    .final-page {
+        width: min(96vw, 90svh * 950 / 650);
+        max-width: 96vw;
+        max-height: 90svh;
+        aspect-ratio: 950 / 650;
+    }
+}
+
+/* SMALL DESKTOP WINDOWS */
+
+@media screen and (min-width: 501px) and (max-width: 900px) {
+    .book,
+    .letter-book,
+    .favourites-book,
+    .page-four-book,
+    .wrapped-book,
+    .page-six-book,
+    .page-seven-book,
+    .page-eight-book,
+    .page-nine-book,
+    .page-ten-book,
+    .page-eleven-book {
+        width: 94vw;
+    }
+}
+
+/* FINAL PAGE ON SMALL SCREENS */
+
+@media screen and (max-width: 600px) {
+    .final-page {
+        width: 96vw;
     }
 }
