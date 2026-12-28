@@ -869,4 +869,256 @@ body {
         margin-top: 25px;
     }
 
+}/* =========================
+   PAGE 4 — PICTURES & MUSIC
+========================= */
+
+.page-four-book .inside {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+/* LEFT PAGE — PICTURES */
+
+.picture-page {
+    background: #e5f0d9;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 35px;
+    position: relative;
+}
+
+.picture-heading {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.picture-heading h1 {
+    color: #60446f;
+    font-size: 34px;
+    letter-spacing: 3px;
+    margin-bottom: 10px;
+}
+
+.picture-heading p {
+    color: #77705f;
+    font-size: 13px;
+    font-style: italic;
+}
+
+.picture-gallery {
+    width: 100%;
+    max-width: 390px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+}
+
+.gallery-photo {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border: 7px solid #fffdf7;
+    box-shadow: 0 5px 14px rgba(0,0,0,.12);
+}
+
+.picture-note {
+    margin-top: 22px;
+    color: #77705f;
+    font-size: 12px;
+    font-style: italic;
+    text-align: center;
+}
+
+/* RIGHT PAGE — MUSIC */
+
+.music-page {
+    background: #e5f0d9;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    padding: 35px 25px;
+}
+
+.music-content {
+    width: 100%;
+    max-width: 350px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.music-eyebrow {
+    color: #80628c;
+    font-size: 10px;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.music-heart {
+    color: #80628c;
+    font-size: 35px;
+    margin-bottom: 12px;
+}
+
+.music-art {
+    width: 150px;
+    height: 150px;
+    background: linear-gradient(145deg, #80628c, #b9a3c5);
+    border: 8px solid #f9f6ed;
+    box-shadow: 0 8px 20px rgba(0,0,0,.15);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.music-note {
+    color: #fffdf7;
+    font-size: 65px;
+}
+
+.music-content h1 {
+    color: #60446f;
+    font-size: 36px;
+    margin-bottom: 5px;
+}
+
+.music-artist {
+    color: #77705f;
+    font-size: 14px;
+    font-style: italic;
+}
+
+.music-divider {
+    width: 65px;
+    height: 1px;
+    background: #9d83a8;
+    margin: 22px 0;
+}
+
+.music-dedication {
+    color: #655d57;
+    font-size: 13px;
+    line-height: 1.8;
+    max-width: 280px;
+    margin-bottom: 22px;
+}
+
+.music-content audio {
+    width: 100%;
+    max-width: 290px;
+    height: 40px;
+}
+
+.music-bottom {
+    color: #80628c;
+    font-size: 11px;
+    font-style: italic;
+    margin-top: 18px;
+}
+
+.music-next {
+    color: #60446f;
+    text-decoration: none;
+    font-size: 12px;
+    margin-top: 25px;
+    border-bottom: 1px solid #80628c;
+    padding-bottom: 5px;
+}
+
+.music-back {
+    position: absolute;
+    bottom: 25px;
+    left: 25px;
+    color: #80628c;
+    text-decoration: none;
+    font-size: 11px;
+}
+
+.music-number {
+    position: absolute;
+    bottom: 20px;
+    right: 25px;
+    color: #80628c;
+    font-size: 11px;
+}
+
+/* MOBILE — SCROLLING PAGES */
+
+@media (max-width: 600px) {
+
+    .page-four-book {
+        aspect-ratio: auto;
+        height: auto;
+    }
+
+    .page-four-book .inside {
+        position: relative;
+        inset: auto;
+        display: flex;
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .picture-page {
+        width: 100%;
+        height: auto;
+        min-height: 115vw;
+        padding: 45px 20px 55px;
+    }
+
+    .picture-heading {
+        margin-bottom: 22px;
+    }
+
+    .picture-heading h1 {
+        font-size: 30px;
+    }
+
+    .picture-gallery {
+        width: 100%;
+        max-width: 420px;
+        gap: 10px;
+    }
+
+    .gallery-photo {
+        height: 42vw;
+        max-height: 190px;
+        border-width: 5px;
+    }
+
+    .picture-note {
+        margin-top: 20px;
+    }
+
+    .music-page {
+        width: 100%;
+        min-height: 115vw;
+        height: auto;
+        padding: 45px 20px 65px;
+    }
+
+    .music-art {
+        width: 140px;
+        height: 140px;
+    }
+
+    .music-content h1 {
+        font-size: 34px;
+    }
+
+    .music-back {
+        bottom: 20px;
+        left: 20px;
+    }
+
+    .music-number {
+        bottom: 20px;
+        right: 20px;
+    }
 }
