@@ -1403,4 +1403,435 @@ body {
         bottom: 20px;
         right: 20px;
     }
+}/* =================================
+   PAGE 5 — OUR YEAR IN MESSAGES
+================================= */
+
+.wrapped-book .inside {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+/* GENERAL PAGE STYLING */
+
+.wrapped-left,
+.wrapped-right {
+    background: #e5f0d9;
+    padding: 25px 22px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 13px;
+    position: relative;
+    overflow: hidden;
+}
+
+/* HEADINGS */
+
+.wrapped-header {
+    width: 100%;
+    text-align: center;
+    margin-bottom: 2px;
+}
+
+.wrapped-header p {
+    color: #80628c;
+    font-size: 9px;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+}
+
+.wrapped-header h1 {
+    color: #60446f;
+    font-size: 27px;
+    line-height: 1.2;
+    margin-bottom: 6px;
+}
+
+.wrapped-header span {
+    color: #77705f;
+    font-size: 12px;
+    font-style: italic;
+}
+
+.right-wrapped-header h1 {
+    font-size: 25px;
+}
+
+.right-wrapped-header em {
+    color: #9b78a8;
+}
+
+/* STATISTIC CARDS */
+
+.wrapped-card {
+    width: 100%;
+    background: rgba(255,253,247,.72);
+    border: 1px solid rgba(128,98,140,.18);
+    border-radius: 9px;
+    padding: 13px 15px;
+    box-shadow: 0 4px 12px rgba(65,50,70,.06);
+}
+
+.wrapped-label {
+    color: #80628c;
+    font-size: 9px;
+    letter-spacing: 1.5px;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+/* SIGNATURE EMOJI */
+
+.emoji-card {
+    text-align: center;
+}
+
+.emoji-float {
+    font-size: 35px;
+    margin: 3px 0;
+    animation: emoji-bounce 2s ease-in-out infinite;
+}
+
+@keyframes emoji-bounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-7px);
+    }
+}
+
+.animated-number {
+    color: #60446f;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.wrapped-small {
+    color: #77705f;
+    font-size: 10px;
+    margin-bottom: 10px;
+}
+
+.emoji-counts {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 8px;
+    color: #60446f;
+    font-size: 12px;
+}
+
+.emoji-counts span {
+    color: #77705f;
+    font-size: 10px;
+}
+
+/* WHO IS GUILTY */
+
+.guilty-card {
+    text-align: center;
+}
+
+.guilty-person {
+    padding: 5px 0;
+}
+
+.guilty-person span {
+    color: #80628c;
+    font-size: 10px;
+    font-style: italic;
+}
+
+.guilty-person h2 {
+    color: #60446f;
+    font-size: 18px;
+    margin: 3px 0;
+}
+
+.guilty-person p {
+    color: #77705f;
+    font-size: 11px;
+}
+
+.guilty-person strong {
+    color: #60446f;
+}
+
+/* AWARDS */
+
+.awards-card {
+    text-align: center;
+}
+
+.award-line {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    padding: 5px 0;
+    border-bottom: 1px solid rgba(128,98,140,.15);
+}
+
+.award-line:last-child {
+    border-bottom: none;
+}
+
+.award-line span {
+    color: #80628c;
+    font-size: 10px;
+    font-style: italic;
+}
+
+.award-line strong {
+    color: #60446f;
+    font-size: 13px;
+}
+
+.award-line small {
+    color: #77705f;
+    font-size: 9px;
+}
+
+/* CHAT PRIORITIES */
+
+.love-card {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+}
+
+.love-percentage {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 5px;
+    color: #60446f;
+    font-size: 12px;
+}
+
+.love-percentage strong {
+    font-size: 12px;
+}
+
+.percentage-track {
+    grid-column: 1 / -1;
+    height: 7px;
+    background: #e5dfeb;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.percentage-fill {
+    height: 100%;
+    border-radius: 20px;
+}
+
+.love-fill {
+    width: 50%;
+    background: #80628c;
+}
+
+.money-fill {
+    width: 10%;
+    background: #a58ab0;
+}
+
+.faith-fill {
+    width: 10%;
+    background: #b9a3c5;
+}
+
+.work-fill {
+    width: 10%;
+    background: #cbbbd2;
+}
+
+/* MESSAGE COUNT */
+
+.message-card {
+    text-align: center;
+}
+
+.message-card h2 {
+    color: #60446f;
+    font-size: 35px;
+    margin: 5px 0;
+}
+
+.message-card > p:not(.wrapped-label) {
+    color: #80628c;
+    font-size: 12px;
+}
+
+.message-details {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 13px;
+}
+
+.message-details span {
+    color: #77705f;
+    background: #eee8f4;
+    border-radius: 20px;
+    padding: 5px 8px;
+    font-size: 9px;
+}
+
+/* TOP YAPPER */
+
+.yapper-card {
+    text-align: center;
+}
+
+.yapper-card h2 {
+    color: #60446f;
+    font-size: 20px;
+    margin: 8px 0;
+}
+
+.yapper-card strong {
+    color: #80628c;
+    font-size: 13px;
+}
+
+.yapper-card p {
+    color: #77705f;
+    font-size: 11px;
+    margin: 5px 0;
+}
+
+.yapper-card small {
+    color: #80628c;
+    font-size: 10px;
+    font-style: italic;
+}
+
+/* WHO CARRIED THE CHAT */
+
+.carried-card {
+    text-align: center;
+}
+
+.carried-person {
+    display: flex;
+    justify-content: space-between;
+    color: #60446f;
+    font-size: 11px;
+    margin: 8px 0 5px;
+}
+
+.carried-track {
+    width: 100%;
+    height: 9px;
+    background: #eee8f4;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.carried-victor {
+    width: 59%;
+    height: 100%;
+    background: #80628c;
+    border-radius: 20px;
+}
+
+.carried-bunny {
+    width: 41%;
+    height: 100%;
+    background: #b9a3c5;
+    border-radius: 20px;
+}
+
+.carried-joke {
+    color: #80628c;
+    font-size: 10px;
+    font-style: italic;
+    margin-top: 12px;
+}
+
+/* PAGE LINKS AND NUMBERS */
+
+.wrapped-back,
+.wrapped-next {
+    position: absolute;
+    bottom: 18px;
+    color: #80628c;
+    text-decoration: none;
+    font-size: 10px;
+}
+
+.wrapped-back {
+    left: 22px;
+}
+
+.wrapped-next {
+    right: 22px;
+}
+
+.wrapped-left .page-number,
+.wrapped-right .page-number {
+    bottom: 18px;
+    right: 22px;
+    color: #80628c;
+    font-size: 10px;
+}
+
+/* =================================
+   MOBILE — VERTICAL SCROLLING
+================================= */
+
+@media (max-width: 600px) {
+
+    .wrapped-book {
+        width: 100%;
+        height: auto;
+        aspect-ratio: auto;
+    }
+
+    .wrapped-book .inside {
+        position: relative;
+        inset: auto;
+        display: flex;
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .wrapped-left,
+    .wrapped-right {
+        width: 100%;
+        height: auto;
+        min-height: 0;
+        overflow: visible;
+        padding: 35px 20px 60px;
+        gap: 15px;
+    }
+
+    .wrapped-header h1 {
+        font-size: 29px;
+    }
+
+    .right-wrapped-header h1 {
+        font-size: 26px;
+    }
+
+    .wrapped-card {
+        padding: 16px;
+    }
+
+    .emoji-float {
+        font-size: 40px;
+    }
+
+    .animated-number {
+        font-size: 34px;
+    }
+
+    .wrapped-back,
+    .wrapped-next {
+        bottom: 22px;
+    }
+
 }
