@@ -3211,4 +3211,80 @@ body {
     .final-page {
         width: 96vw;
     }
+}@media screen and (orientation: landscape) and (max-height: 500px) {
+
+    html,
+    body {
+        width: 100%;
+        min-height: 100%;
+        overflow: hidden;
+    }
+
+    body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .book-container {
+        width: 100vw;
+        height: 100dvh;
+        min-height: 0;
+        padding: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        overflow: hidden;
+    }
+
+    .book,
+    .letter-book,
+    .favourites-book,
+    .page-four-book,
+    .wrapped-book,
+    .page-six-book,
+    .page-seven-book,
+    .page-eight-book,
+    .page-nine-book,
+    .page-ten-book,
+    .page-eleven-book {
+        width: min(98vw, calc(96dvh * 950 / 650));
+        max-width: 98vw;
+        aspect-ratio: 950 / 650;
+        height: auto;
+        max-height: 96dvh;
+        flex-shrink: 0;
+    }
+
+    .inside,
+    .page-seven-inside,
+    .page-eight-inside,
+    .page-nine-inside,
+    .page-ten-inside,
+    .page-eleven-inside {
+        width: 100%;
+        height: 100%;
+    }
+
+    .book-cover {
+        height: 100%;
+    }
+
+    .instruction {
+        display: none;
+    }
+
+    .final-page-body {
+        width: 100vw;
+        height: 100dvh;
+        min-height: 0;
+        overflow: hidden;
+        padding: 0;
+    }
+
+    .final-page {
+        width: min(98vw, calc(96dvh * 950 / 650));
+        aspect-ratio: 950 / 650;
+        max-height: 96dvh;
+    }
 }
