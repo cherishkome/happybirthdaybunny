@@ -1,0 +1,60 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Bunny Edition — The End</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="final-page-body">
+
+    <main class="final-page">
+
+        <div class="final-decoration decoration-one">♡</div>
+        <div class="final-decoration decoration-two">✦</div>
+        <div class="final-decoration decoration-three">♡</div>
+        <div class="final-decoration decoration-four">✧</div>
+
+        <div class="final-message">
+
+            <div class="final-line"></div>
+
+            <h1>
+                The book is over,<br>
+                but our story isn't.
+            </h1>
+
+            <div class="final-heart">♡</div>
+
+            <h2>HAPPY BIRTHDAY</h2>
+
+            <h3>BUNNY</h3>
+
+            <p class="final-bottom-note">
+                With love, always.
+            </p>
+
+            <div class="final-line bottom-line"></div>
+
+        </div>
+
+        <p class="final-page-number">16</p>
+
+    </main>
+<script>
+    const nextPage = document.querySelector(".page-twelve-next");
+    const book = document.querySelector(".page-eleven-book");
+
+    nextPage.addEventListener("click", function(event) {
+        event.preventDefault();
+
+        book.classList.add("closing");
+
+        setTimeout(function() {
+            window.location.href = nextPage.href;
+        }, 1500);
+    });
+</script>
+</body>
+</html>
