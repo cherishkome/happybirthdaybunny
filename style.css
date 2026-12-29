@@ -1833,5 +1833,1451 @@ body {
     .wrapped-next {
         bottom: 22px;
     }
+/* =================================
+   PAGE 6 — LOVE LETTER & MUSIC
+================================= */
 
+/* GENERAL */
+
+.page-six-book .inside {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+/* =================================
+   LEFT PAGE — LOVE LETTER
+================================= */
+
+.page-six-letter {
+    background: #e5f0d9;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 35px 30px;
+    position: relative;
+}
+
+.six-letter-heading {
+    width: 100%;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.six-letter-heading p {
+    color: #80628c;
+    font-size: 10px;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.six-letter-heading h1 {
+    color: #60446f;
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+.six-letter-heading span {
+    color: #80628c;
+    font-size: 13px;
+    font-style: italic;
+}
+
+.six-letter-scroll {
+    width: 100%;
+    max-width: 390px;
+    max-height: 430px;
+    overflow-y: auto;
+    padding: 5px 8px 25px 0;
+    scrollbar-width: thin;
+    scrollbar-color: #b9a3c5 transparent;
+}
+
+.six-letter-scroll p {
+    color: #514b49;
+    font-size: 13px;
+    line-height: 1.9;
+    text-align: justify;
+    margin-bottom: 17px;
+}
+
+/* =================================
+   RIGHT PAGE — MUSIC
+================================= */
+
+.page-six-music {
+    background: #e5f0d9;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    padding: 35px 25px;
+}
+
+.six-music-content {
+    width: 100%;
+    max-width: 350px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.six-music-heart {
+    color: #80628c;
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.six-music-art {
+    width: 175px;
+    height: 175px;
+    background: linear-gradient(145deg, #80628c, #b9a3c5);
+    border: 9px solid #f9f6ed;
+    box-shadow: 0 8px 22px rgba(0,0,0,.15);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 25px;
+}
+
+.six-music-art span {
+    color: #fffdf7;
+    font-size: 75px;
+}
+
+.six-music-caption {
+    color: #80628c;
+    font-size: 10px;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+.six-music-content h1 {
+    color: #60446f;
+    font-size: 34px;
+    letter-spacing: 3px;
+    margin-bottom: 7px;
+}
+
+.six-music-artist {
+    color: #77705f;
+    font-size: 14px;
+    letter-spacing: 2px;
+}
+
+.six-music-line {
+    width: 65px;
+    height: 1px;
+    background: #9d83a8;
+    margin: 25px 0;
+}
+
+.six-music-message {
+    color: #655d57;
+    font-size: 13px;
+    line-height: 1.9;
+    max-width: 280px;
+    margin-bottom: 25px;
+}
+
+.six-music-content audio {
+    width: 100%;
+    max-width: 290px;
+    height: 40px;
+}
+
+.six-music-footer {
+    color: #80628c;
+    font-size: 12px;
+    font-style: italic;
+    margin-top: 20px;
+}
+
+/* PAGE NUMBERS AND LINKS */
+
+.six-music-number {
+    position: absolute;
+    bottom: 20px;
+    right: 25px;
+    color: #80628c;
+    font-size: 11px;
+}
+
+.six-music-back {
+    position: absolute;
+    bottom: 20px;
+    left: 25px;
+    color: #80628c;
+    text-decoration: none;
+    font-size: 11px;
+}
+
+.page-seven-next {
+    position: absolute;
+    bottom: 55px;
+    color: #60446f;
+    text-decoration: none;
+    font-size: 12px;
+    border-bottom: 1px solid #80628c;
+    padding-bottom: 5px;
+}
+
+/* =================================
+   MOBILE — VERTICAL SCROLLING
+================================= */
+
+@media (max-width: 600px) {
+
+    .page-six-book {
+        width: 100%;
+        height: auto;
+        aspect-ratio: auto;
+    }
+
+    .page-six-book .inside {
+        position: relative;
+        inset: auto;
+        display: flex;
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    /* Letter page */
+
+    .page-six-letter {
+        width: 100%;
+        height: auto;
+        min-height: 0;
+        padding: 45px 22px 60px;
+    }
+
+    .six-letter-heading {
+        margin-bottom: 25px;
+    }
+
+    .six-letter-heading h1 {
+        font-size: 29px;
+    }
+
+    .six-letter-scroll {
+        width: 100%;
+        max-width: none;
+        max-height: none;
+        overflow: visible;
+        padding: 0;
+    }
+
+    .six-letter-scroll p {
+        font-size: 15px;
+        line-height: 1.9;
+        margin-bottom: 20px;
+        text-align: left;
+    }
+
+    /* Music page */
+
+    .page-six-music {
+        width: 100%;
+        height: auto;
+        min-height: 115vw;
+        padding: 50px 20px 85px;
+    }
+
+    .six-music-art {
+        width: 155px;
+        height: 155px;
+    }
+
+    .six-music-content h1 {
+        font-size: 30px;
+    }
+
+    .six-music-back {
+        left: 20px;
+        bottom: 20px;
+    }
+
+    .six-music-number {
+        right: 20px;
+        bottom: 20px;
+    }
+
+    .page-seven-next {
+        bottom: 50px;
+    }
+
+}
+}/* =================================
+   PAGE 7 — PICTURES & MUSIC
+================================= */
+
+/* GENERAL */
+
+.page-seven-book .page-seven-inside {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+/* =================================
+   LEFT PAGE — PICTURE GALLERY
+================================= */
+
+.page-seven-gallery {
+    background: #e5f0d9;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 35px;
+    position: relative;
+}
+
+.page-seven-gallery h2 {
+    color: #60446f;
+    font-size: 27px;
+    letter-spacing: 2px;
+    text-align: center;
+    margin-bottom: 8px;
+}
+
+.seven-subtitle {
+    color: #80628c;
+    font-size: 12px;
+    font-style: italic;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.seven-pictures {
+    width: 100%;
+    max-width: 390px;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+}
+
+.seven-pictures img {
+    display: block;
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border: 7px solid #fffdf7;
+    box-shadow: 0 5px 14px rgba(0,0,0,.12);
+}
+
+.seven-caption {
+    color: #77705f;
+    font-size: 12px;
+    font-style: italic;
+    text-align: center;
+    margin-top: 22px;
+}
+
+/* =================================
+   RIGHT PAGE — MUSIC
+================================= */
+
+.page-seven-music {
+    background: #e5f0d9;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    padding: 35px 25px;
+}
+
+.seven-music-content {
+    width: 100%;
+    max-width: 350px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.seven-music-label {
+    color: #80628c;
+    font-size: 10px;
+    letter-spacing: 3px;
+    margin-bottom: 25px;
+}
+
+.seven-music-art {
+    width: 175px;
+    height: 175px;
+    background: linear-gradient(145deg, #80628c, #b9a3c5);
+    border: 9px solid #f9f6ed;
+    box-shadow: 0 8px 22px rgba(0,0,0,.15);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fffdf7;
+    font-size: 75px;
+    margin-bottom: 25px;
+}
+
+.seven-music-content h2 {
+    color: #60446f;
+    font-size: 30px;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+}
+
+.seven-artist {
+    color: #77705f;
+    font-size: 13px;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+}
+
+.seven-music-content audio {
+    width: 100%;
+    max-width: 290px;
+    height: 40px;
+}
+
+.seven-dedication {
+    color: #80628c;
+    font-size: 12px;
+    font-style: italic;
+    line-height: 1.8;
+    margin-top: 22px;
+}
+
+.seven-previous,
+.page-eight-next {
+    position: absolute;
+    bottom: 22px;
+    color: #80628c;
+    text-decoration: none;
+    font-size: 11px;
+}
+
+.seven-previous {
+    left: 25px;
+}
+
+.page-eight-next {
+    right: 25px;
+}
+
+/* =================================
+   MOBILE — VERTICAL SCROLLING
+================================= */
+
+@media (max-width: 600px) {
+
+    .page-seven-book {
+        width: 100%;
+        height: auto;
+        aspect-ratio: auto;
+    }
+
+    .page-seven-book .page-seven-inside {
+        position: relative;
+        inset: auto;
+        display: flex;
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    /* Picture page */
+
+    .page-seven-gallery {
+        width: 100%;
+        height: auto;
+        min-height: 0;
+        padding: 45px 20px 55px;
+    }
+
+    .page-seven-gallery h2 {
+        font-size: 25px;
+    }
+
+    .seven-pictures {
+        width: 100%;
+        max-width: 420px;
+        gap: 10px;
+    }
+
+    .seven-pictures img {
+        height: 42vw;
+        max-height: 190px;
+        border-width: 5px;
+    }
+
+    /* Music page */
+
+    .page-seven-music {
+        width: 100%;
+        height: auto;
+        min-height: 115vw;
+        padding: 50px 20px 75px;
+    }
+
+    .seven-music-art {
+        width: 150px;
+        height: 150px;
+        font-size: 65px;
+    }
+
+    .seven-music-content h2 {
+        font-size: 27px;
+    }
+
+    .seven-previous {
+        left: 20px;
+        bottom: 20px;
+    }
+
+    .page-eight-next {
+        right: 20px;
+        bottom: 20px;
+    }
+
+}/* =================================
+   PAGE 8 — A LETTER TO YOU
+================================= */
+
+.page-eight-book .page-eight-inside {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+/* BOTH PAGES */
+
+.page-eight-left,
+.page-eight-right {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: #e5f0d9;
+    padding: 45px 38px 55px;
+    overflow: hidden;
+}
+
+/* LABEL */
+
+.eight-label {
+    font-size: 11px;
+    letter-spacing: 4px;
+    color: #75608d;
+    text-align: center;
+    margin-bottom: 25px;
+    flex-shrink: 0;
+}
+
+/* LETTER TEXT */
+
+.eight-letter-scroll {
+    width: 100%;
+    max-height: 470px;
+    overflow-y: auto;
+    padding: 0 12px;
+    scrollbar-width: thin;
+    scrollbar-color: #9a83aa transparent;
+}
+
+.eight-letter-scroll p {
+    font-size: 14px;
+    line-height: 1.9;
+    color: #423b45;
+    text-align: justify;
+    margin-bottom: 19px;
+}
+
+.eight-letter-scroll em {
+    color: #76568b;
+    font-style: italic;
+}
+
+/* CLOSING LINES */
+
+.eight-letter-scroll .eight-ending {
+    text-align: center;
+    font-size: 19px;
+    color: #76568b;
+    font-style: italic;
+    margin-top: 25px;
+    margin-bottom: 12px;
+}
+
+/* PAGE NUMBERS */
+
+.eight-page-number {
+    position: absolute;
+    bottom: 18px;
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #8a7890;
+}
+
+/* NAVIGATION */
+
+.eight-previous,
+.page-nine-next {
+    position: absolute;
+    bottom: 17px;
+    font-size: 11px;
+    color: #76568b;
+    text-decoration: none;
+}
+
+.eight-previous {
+    left: 25px;
+}
+
+.page-nine-next {
+    right: 25px;
+}
+
+/* MOBILE SCROLLING MODE */
+
+@media (max-width: 600px) {
+
+    .page-eight-book {
+        width: 100%;
+        height: auto;
+        aspect-ratio: auto;
+    }
+
+    .page-eight-book .page-eight-inside {
+        position: relative;
+        inset: auto;
+        display: flex;
+        flex-direction: column;
+        gap: 18px;
+        opacity: 1;
+        pointer-events: auto;
+    }
+
+    .page-eight-left,
+    .page-eight-right {
+        width: 100%;
+        height: auto;
+        min-height: 115vw;
+        padding: 45px 23px 60px;
+        overflow: visible;
+    }
+
+    .eight-label {
+        font-size: 10px;
+        margin-bottom: 25px;
+    }
+
+    .eight-letter-scroll {
+        max-height: none;
+        overflow: visible;
+        padding: 0 3px;
+    }
+
+    .eight-letter-scroll p {
+        font-size: 15px;
+        line-height: 1.9;
+        margin-bottom: 20px;
+    }
+
+    .eight-letter-scroll .eight-ending {
+        font-size: 20px;
+    }
+
+    .eight-page-number {
+        bottom: 18px;
+    }
+
+    .eight-previous,
+    .page-nine-next {
+        bottom: 18px;
+        font-size: 10px;
+    }
+
+}/* =================================
+   PAGE 9 — A LITTLE MORE FROM THE HEART
+================================= */
+
+.page-nine-book .page-nine-inside {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+/* BOTH PAGES */
+
+.page-nine-left,
+.page-nine-right {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: #e5f0d9;
+    padding: 45px 38px 55px;
+    overflow: hidden;
+}
+
+/* LABEL */
+
+.nine-label {
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: #76568b;
+    text-align: center;
+    margin-bottom: 25px;
+    flex-shrink: 0;
+}
+
+/* LETTER TEXT */
+
+.nine-letter-scroll {
+    width: 100%;
+    max-height: 470px;
+    overflow-y: auto;
+    padding: 0 12px;
+    scrollbar-width: thin;
+    scrollbar-color: #9a83aa transparent;
+}
+
+.nine-letter-scroll p {
+    font-size: 14px;
+    line-height: 1.9;
+    color: #423b45;
+    text-align: justify;
+    margin-bottom: 19px;
+}
+
+.nine-letter-scroll em {
+    color: #76568b;
+    font-style: italic;
+}
+
+/* ENDING */
+
+.nine-letter-scroll .nine-ending {
+    text-align: center;
+    font-size: 20px;
+    color: #76568b;
+    font-style: italic;
+    margin-top: 30px;
+    margin-bottom: 15px;
+}
+
+/* PAGE NUMBERS */
+
+.nine-page-number {
+    position: absolute;
+    bottom: 18px;
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #8a7890;
+}
+
+/* NAVIGATION */
+
+.nine-previous,
+.page-ten-next {
+    position: absolute;
+    bottom: 17px;
+    font-size: 11px;
+    color: #76568b;
+    text-decoration: none;
+}
+
+.nine-previous {
+    left: 25px;
+}
+
+.page-ten-next {
+    right: 25px;
+}
+
+/* MOBILE SCROLLING MODE */
+
+@media (max-width: 600px) {
+
+    .page-nine-book {
+        width: 100%;
+        height: auto;
+        aspect-ratio: auto;
+    }
+
+    .page-nine-book .page-nine-inside {
+        position: relative;
+        inset: auto;
+        display: flex;
+        flex-direction: column;
+        gap: 18px;
+        opacity: 1;
+        pointer-events: auto;
+    }
+
+    .page-nine-left,
+    .page-nine-right {
+        width: 100%;
+        height: auto;
+        min-height: 115vw;
+        padding: 45px 23px 60px;
+        overflow: visible;
+    }
+
+    .nine-label {
+        font-size: 10px;
+        margin-bottom: 25px;
+    }
+
+    .nine-letter-scroll {
+        max-height: none;
+        overflow: visible;
+        padding: 0 3px;
+    }
+
+    .nine-letter-scroll p {
+        font-size: 15px;
+        line-height: 1.9;
+        margin-bottom: 20px;
+    }
+
+    .nine-letter-scroll .nine-ending {
+        font-size: 21px;
+    }
+
+    .nine-page-number {
+        bottom: 18px;
+    }
+
+    .nine-previous,
+    .page-ten-next {
+        bottom: 18px;
+        font-size: 10px;
+    }
+}/* =================================
+   PAGE 10 — LETTER & VIDEO
+================================= */
+
+.page-ten-book .page-ten-inside {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+/* LEFT PAGE */
+
+.page-ten-left {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: #e5f0d9;
+    padding: 40px 35px 55px;
+    overflow: hidden;
+}
+
+.ten-letter-scroll {
+    width: 100%;
+    max-height: 540px;
+    overflow-y: auto;
+    padding: 0 12px;
+    scrollbar-width: thin;
+    scrollbar-color: #9a83aa transparent;
+}
+
+.ten-letter-scroll p {
+    color: #423b45;
+    font-size: 13px;
+    line-height: 1.85;
+    text-align: justify;
+    margin-bottom: 17px;
+}
+
+.ten-letter-scroll em {
+    color: #76568b;
+    font-style: italic;
+}
+
+.ten-letter-scroll .ten-ps {
+    text-align: center;
+    color: #76568b;
+    font-style: italic;
+    margin-top: 25px;
+}
+
+/* RIGHT PAGE — VIDEO */
+
+.page-ten-right {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: #e5f0d9;
+    padding: 40px 30px 55px;
+}
+
+.ten-video-content {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.ten-video-label {
+    color: #76568b;
+    font-size: 11px;
+    letter-spacing: 3px;
+    margin-bottom: 25px;
+}
+
+.ten-video-frame {
+    width: 90%;
+    max-width: 390px;
+    aspect-ratio: 9 / 16;
+    overflow: hidden;
+    border: 7px solid #fff;
+    border-radius: 5px;
+    box-shadow: 0 10px 25px rgba(65, 45, 75, 0.16);
+    background: #d5c9dd;
+}
+
+.ten-video-frame video {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: contain;
+    background: #222;
+}
+
+.ten-video-caption {
+    margin-top: 20px;
+    color: #76568b;
+    font-size: 13px;
+    font-style: italic;
+}
+
+/* PAGE NUMBERS */
+
+.ten-page-number {
+    position: absolute;
+    bottom: 18px;
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #8a7890;
+}
+
+/* NAVIGATION */
+
+.ten-previous,
+.page-eleven-next {
+    position: absolute;
+    bottom: 17px;
+    font-size: 11px;
+    color: #76568b;
+    text-decoration: none;
+}
+
+.ten-previous {
+    left: 25px;
+}
+
+.page-eleven-next {
+    right: 25px;
+}
+
+/* MOBILE SCROLLING MODE */
+
+@media (max-width: 600px) {
+
+    .page-ten-book {
+        width: 100%;
+        height: auto;
+        aspect-ratio: auto;
+    }
+
+    .page-ten-book .page-ten-inside {
+        position: relative;
+        inset: auto;
+        display: flex;
+        flex-direction: column;
+        gap: 18px;
+        opacity: 1;
+        pointer-events: auto;
+    }
+
+    .page-ten-left,
+    .page-ten-right {
+        width: 100%;
+        height: auto;
+        overflow: visible;
+    }
+
+    .page-ten-left {
+        min-height: 115vw;
+        padding: 40px 23px 60px;
+    }
+
+    .ten-letter-scroll {
+        max-height: none;
+        overflow: visible;
+        padding: 0 3px;
+    }
+
+    .ten-letter-scroll p {
+        font-size: 15px;
+        line-height: 1.9;
+        margin-bottom: 20px;
+    }
+
+    .page-ten-right {
+        min-height: 125vw;
+        padding: 45px 20px 65px;
+    }
+
+    .ten-video-label {
+        font-size: 10px;
+        margin-bottom: 22px;
+    }
+
+    .ten-video-frame {
+        width: 85%;
+        max-width: 360px;
+    }
+
+    .ten-video-caption {
+        font-size: 12px;
+    }
+
+    .ten-previous,
+    .page-eleven-next {
+        bottom: 20px;
+        font-size: 10px;
+    }
+
+}/* =================================
+   PAGE 11 — FINAL PICTURES & SONG
+================================= */
+
+.page-eleven-book .page-eleven-inside {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+/* LEFT PAGE — FINAL GALLERY */
+
+.page-eleven-left {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #e5f0d9;
+    padding: 35px;
+    overflow: hidden;
+}
+
+.final-gallery {
+    width: 90%;
+    height: 85%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    gap: 14px;
+}
+
+.final-gallery img {
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+    object-fit: cover;
+    border: 7px solid white;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.13);
+}
+
+/* RIGHT PAGE — FINAL SONG */
+
+.page-eleven-right {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #e5f0d9;
+    padding: 40px 30px 60px;
+}
+
+.final-song-content {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.final-song-heart {
+    color: #76568b;
+    font-size: 55px;
+    margin-bottom: 15px;
+    animation: final-heart-beat 1.8s infinite;
+}
+
+@keyframes final-heart-beat {
+    0%, 100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.15);
+    }
+}
+
+.final-song-label {
+    font-size: 11px;
+    letter-spacing: 4px;
+    color: #8a7890;
+    margin-bottom: 22px;
+}
+
+.final-song-content h2 {
+    font-size: 38px;
+    font-weight: normal;
+    font-style: italic;
+    color: #76568b;
+    margin-bottom: 10px;
+}
+
+.final-song-artist {
+    font-size: 14px;
+    letter-spacing: 3px;
+    color: #655b69;
+    margin-bottom: 30px;
+}
+
+.final-song-content audio {
+    width: 90%;
+    max-width: 340px;
+}
+
+.final-song-note {
+    margin-top: 25px;
+    font-size: 14px;
+    font-style: italic;
+    color: #76568b;
+}
+
+/* PAGE NUMBER */
+
+.eleven-page-number {
+    position: absolute;
+    bottom: 18px;
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #8a7890;
+}
+
+/* NEXT PAGE */
+
+.page-twelve-next {
+    position: absolute;
+    bottom: 17px;
+    right: 25px;
+    color: #76568b;
+    font-size: 11px;
+    text-decoration: none;
+}
+
+/* MOBILE SCROLLING MODE */
+
+@media (max-width: 600px) {
+
+    .page-eleven-book {
+        width: 100%;
+        height: auto;
+        aspect-ratio: auto;
+    }
+
+    .page-eleven-book .page-eleven-inside {
+        position: relative;
+        inset: auto;
+        display: flex;
+        flex-direction: column;
+        gap: 18px;
+        opacity: 1;
+        pointer-events: auto;
+    }
+
+    .page-eleven-left,
+    .page-eleven-right {
+        width: 100%;
+        height: auto;
+        overflow: visible;
+    }
+
+    .page-eleven-left {
+        min-height: 115vw;
+        padding: 30px 20px 55px;
+    }
+
+    .final-gallery {
+        width: 100%;
+        height: auto;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 42vw 42vw;
+        gap: 12px;
+    }
+
+    .final-gallery img {
+        height: 42vw;
+        border-width: 5px;
+    }
+
+    .page-eleven-right {
+        min-height: 115vw;
+        padding: 45px 20px 65px;
+    }
+
+    .final-song-heart {
+        font-size: 50px;
+    }
+
+    .final-song-content h2 {
+        font-size: 36px;
+    }
+
+    .final-song-content audio {
+        width: 100%;
+    }
+
+    .final-song-note {
+        font-size: 13px;
+    }
+
+    .page-twelve-next {
+        bottom: 20px;
+        font-size: 10px;
+    }
+
+}/* PAGE 11 CLOSING ANIMATION */
+
+.page-eleven-book.closing {
+    animation: close-final-book 1.5s ease forwards;
+}
+
+@keyframes close-final-book {
+    0% {
+        transform: scale(1);
+        opacity: 1;
+    }
+
+    100% {
+        transform: scale(0.85);
+        opacity: 0;
+    }
+}/* =================================
+   PAGE 12 — THE FINAL PAGE
+================================= */
+
+.final-page-body {
+    min-height: 100vh;
+    background: #eee8f4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+    overflow-x: hidden;
+}
+
+.final-page {
+    position: relative;
+    width: min(100%, 950px);
+    min-height: 650px;
+    background: #e5f0d9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+}
+
+/* MAIN MESSAGE */
+
+.final-message {
+    position: relative;
+    z-index: 2;
+    width: 85%;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.final-line {
+    width: 100px;
+    height: 1px;
+    background: #9276a5;
+    margin-bottom: 35px;
+}
+
+.final-message h1 {
+    font-size: clamp(35px, 5vw, 58px);
+    line-height: 1.35;
+    font-weight: normal;
+    font-style: italic;
+    color: #604875;
+}
+
+.final-heart {
+    font-size: 55px;
+    color: #9276a5;
+    margin: 25px 0;
+    animation: closing-heart 2s infinite;
+}
+
+@keyframes closing-heart {
+    0%, 100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.15);
+    }
+}
+
+.final-message h2 {
+    font-size: 13px;
+    letter-spacing: 6px;
+    color: #8a7890;
+    font-weight: normal;
+    margin-bottom: 15px;
+}
+
+.final-message h3 {
+    font-size: clamp(45px, 7vw, 75px);
+    letter-spacing: 8px;
+    color: #604875;
+    font-weight: normal;
+}
+
+.final-bottom-note {
+    font-size: 15px;
+    font-style: italic;
+    color: #76568b;
+    margin-top: 25px;
+}
+
+.bottom-line {
+    margin-top: 35px;
+    margin-bottom: 0;
+}
+
+/* FLOATING DECORATIONS */
+
+.final-decoration {
+    position: absolute;
+    color: rgba(118, 86, 139, 0.35);
+    animation: float-decoration 5s ease-in-out infinite;
+}
+
+.decoration-one {
+    top: 12%;
+    left: 12%;
+    font-size: 45px;
+}
+
+.decoration-two {
+    top: 20%;
+    right: 15%;
+    font-size: 35px;
+    animation-delay: 1s;
+}
+
+.decoration-three {
+    bottom: 15%;
+    left: 18%;
+    font-size: 38px;
+    animation-delay: 2s;
+}
+
+.decoration-four {
+    bottom: 18%;
+    right: 12%;
+    font-size: 45px;
+    animation-delay: 1.5s;
+}
+
+@keyframes float-decoration {
+    0%, 100% {
+        transform: translateY(0) rotate(0deg);
+    }
+
+    50% {
+        transform: translateY(-15px) rotate(12deg);
+    }
+}
+
+/* PAGE NUMBER */
+
+.final-page-number {
+    position: absolute;
+    bottom: 20px;
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: #8a7890;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    .final-page-body {
+        padding: 15px;
+    }
+
+    .final-page {
+        width: 100%;
+        min-height: 85vh;
+        padding: 30px 15px;
+    }
+
+    .final-message {
+        width: 95%;
+    }
+
+    .final-message h1 {
+        font-size: clamp(32px, 9vw, 45px);
+    }
+
+    .final-heart {
+        font-size: 48px;
+        margin: 22px 0;
+    }
+
+    .final-message h2 {
+        font-size: 11px;
+        letter-spacing: 4px;
+    }
+
+    .final-message h3 {
+        font-size: 48px;
+        letter-spacing: 5px;
+    }
+
+    .final-bottom-note {
+        font-size: 14px;
+    }
+
+    .decoration-one {
+        top: 8%;
+        left: 7%;
+    }
+
+    .decoration-two {
+        top: 12%;
+        right: 7%;
+    }
+
+    .decoration-three {
+        bottom: 12%;
+        left: 8%;
+    }
+
+    .decoration-four {
+        bottom: 12%;
+        right: 7%;
+    }
 }

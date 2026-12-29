@@ -42,19 +42,6 @@
         <p class="final-page-number">16</p>
 
     </main>
-<script>
-    const nextPage = document.querySelector(".page-twelve-next");
-    const book = document.querySelector(".page-eleven-book");
 
-    nextPage.addEventListener("click", function(event) {
-        event.preventDefault();
-
-        book.classList.add("closing");
-
-        setTimeout(function() {
-            window.location.href = nextPage.href;
-        }, 1500);
-    });
-</script>
 </body>
 </html>
